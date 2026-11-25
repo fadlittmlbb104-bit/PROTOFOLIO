@@ -1,0 +1,176 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffff;
+}
+
+.header {
+    background-color: #0b1120;
+    border-bottom: 1px solid #e2e0f0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.navbar {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+.logo span {
+    color: white;
+}
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+.nav-link {
+    color: #1e293b;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+.nav-link:hover {
+    color: whitesmoke;
+}
+/*style css*/
+
+.home {
+    min-height: 85vh;
+    padding: 80px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(
+        135deg
+        #eff6ef
+        #fff
+    );
+}
+.home-content {
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+}
+.home h1 {
+    color: #3964f0;
+    font-size: clamp(20px, 7vw, 70px);
+    margin-bottom: 15px;
+}
+.home h1 samp {
+    color: #2563eb;
+}
+.home h2 {
+    color: #475569;
+    font-size: clamp(18px, 3vw, 25px);
+    margin-bottom: 20px;
+}
+.home-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+.btn-primary {
+    color: white;
+    background-color: #2563eb;
+}
+.btn-primary:hover {
+    background-color: #1d4ed8;
+}
+.btn-outline {
+    color: #2563eb;
+    border: 1px solid #2563eb;
+}
+.btn-outline:hover {
+    background-color: #2563eb;
+    color: white;
+}
+.section{
+    padding: 80px 0;
+}
+
+.container{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-title{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.pembungkus-about{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.about-gambar{
+    flex: 1;
+    min-width: 260px;
+    text-align: center;
+}
+.about-gambar img{
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.isi-about{
+    flex: 1.5;
+    min-width: 300px;
+}
+
+.isi-about h3{
+    font-size: 24px;
+    color: #172554;
+    margin-bottom: 15px;
+}
+
+.detail-about{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid grey;
+}
+
+.detail-item strong{
+    color: #172554;
+}
